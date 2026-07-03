@@ -1,12 +1,4 @@
-2026-07-01 19:34:01,178 | INFO | Preparing MARKET order for BTCUSDT | side=BUY | qty=0.001 | price=None
-2026-07-01 19:34:01,178 | INFO | Dry run enabled; no real order will be sent.
-2026-07-01 19:34:01,178 | INFO | Placing market order | symbol=BTCUSDT | side=BUY | quantity=0.001
-2026-07-01 19:34:01,179 | INFO | Order completed successfully: {'orderId': -1, 'status': 'DRY_RUN', 'executedQty': '0', 'avgPrice': '0', 'success': True}
-2026-07-01 19:34:17,616 | INFO | Preparing LIMIT order for BTCUSDT | side=SELL | qty=0.001 | price=108000.0
-2026-07-01 19:34:17,616 | INFO | Dry run enabled; no real order will be sent.
-2026-07-01 19:34:17,616 | INFO | Placing limit order | symbol=BTCUSDT | side=SELL | quantity=0.001 | price=108000.0
-2026-07-01 19:34:17,620 | INFO | Order completed successfully: {'orderId': -1, 'status': 'DRY_RUN', 'executedQty': '0', 'avgPrice': '0', 'success': True}
-2026-07-01 19:38:03,430 | INFO | Preparing MARKET order for BTCUSDT | side=BUY | qty=0.001 | price=None
-2026-07-01 19:38:03,430 | INFO | Dry run enabled; no real order will be sent.
-2026-07-01 19:38:03,430 | INFO | Placing market order | symbol=BTCUSDT | side=BUY | quantity=0.001
-2026-07-01 19:38:03,431 | INFO | Order completed successfully: {'orderId': -1, 'status': 'DRY_RUN', 'executedQty': '0', 'avgPrice': '0', 'success': True}
+2026-07-01 19:31:07,233 | INFO | Preparing MARKET order for BTCUSDT | side=BUY | qty=0.001 | price=None
+2026-07-01 19:31:07,233 | INFO | Dry run enabled; no real order will be sent.
+2026-07-01 19:31:07,233 | INFO | Placing market order | symbol=BTCUSDT | side=BUY | quantity=0.001
+2026-07-01 19:31:07,234 | INFO | Order completed successfully: {'orderId': -1, 'status': 'DRY_RUN', 'executedQty': '0', 'avgPrice': '0', 'success': True}
